@@ -1,0 +1,18 @@
+{
+  "name": "Decky Levels",
+  "author": "Rayek",
+  "flags": [],
+  "api_version": 1,
+  "main": "main.py",
+  "bin": "dist/index.js",
+  "version": "0.1.0",
+  "publish": {
+    "tags": [],
+    "description": "Matching brightness and volume bars for Steam, in games too.",
+    "image": "https://raw.githubusercontent.com/Rayekkk/DeckyLevels/main/docs/logo.webp"
+  },
+  "decky_reloaded": {
+    "backend": { "x86_64": "bin/backend-x86_64", "aarch64": "bin/backend-aarch64" },
+    "protocol": 1
+  }
+}
