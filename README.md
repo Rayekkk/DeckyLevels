@@ -44,7 +44,7 @@ The plugin only shows the levels, it does not change them. When it cannot replac
 | **Plugin loader** | The newest stable [Decky Loader](https://decky.xyz), tested on 4.0.0 |
 | **Extra packages** | None |
 
-Not checked yet: other handhelds, including all with an ARM processor, headphones and Bluetooth connected while the plugin runs, the PIN screen, a bar on the screen when the console goes to sleep, adaptive brightness in changing light, and an update from a real release. [The full list](docs/GUIDE.md#what-was-tested)
+Not checked yet: other handhelds, including all with an ARM processor, HDMI and Bluetooth outputs connected while the plugin runs, a bar on the screen when the console goes to sleep, and an update from a real release. [The full list](docs/GUIDE.md#what-was-tested)
 
 ## Installation
 

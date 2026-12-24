@@ -86,6 +86,7 @@ When there is a newer release, a row at the top of the panel opens **About**. **
 On a Legion Go 2 with SteamOS 3.9.10 and Decky 4.0.0:
 
 - By hand, with the controller Steam sees as a Steam Deck one: the brightness shortcut and the volume buttons, in Steam and in Hollow Knight.
+- By hand as well: choosing a color with a touch and with the D-pad, headphones connected while the plugin runs, the PIN screen, and adaptive brightness in changing light.
 - Never two bars at once, sampled every 30 ms while the volume changed.
 - Steam's volume bar comes back when the plugin is turned off, also with a bar on the screen. The bars work again after the plugin is reloaded, its backend is killed and Decky restarts.
 - After a bar is gone, Steam's window is no longer held over the game.
@@ -98,7 +99,7 @@ On a Legion Go 2 with SteamOS 3.9.10 and Decky 4.0.0:
 
 Steam's signal for the held Steam button also came from a virtual DualSense Edge, but Steam has no brightness shortcut for it.
 
-Not checked: other handhelds, including all with an ARM processor, headphones, HDMI and Bluetooth outputs connected while the plugin runs, the PIN screen, going to sleep with a bar on the screen, adaptive brightness in changing light, choosing a color with the D-pad or a touch, and the update from a real release.
+Not checked: other handhelds, including all with an ARM processor, HDMI and Bluetooth outputs connected while the plugin runs, going to sleep with a bar on the screen, and the update from a real release.
 
 ## How it works
 
