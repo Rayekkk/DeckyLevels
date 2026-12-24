@@ -90,14 +90,15 @@ On a Legion Go 2 with SteamOS 3.9.10 and Decky 4.0.0:
 - Steam's volume bar comes back when the plugin is turned off, also with a bar on the screen. The bars work again after the plugin is reloaded, its backend is killed and Decky restarts.
 - After a bar is gone, Steam's window is no longer held over the game.
 - With the volume slider in the Quick Access Menu open, no bar shows.
-- The preview on the plugin's page, and gone on the other tabs, in the color window and after closing the menu.
-- Confirming and canceling the color window, all switches, **Reset to defaults**, **Reload bars** and a look of my own after the plugin was reloaded.
+- The preview on the plugin's page, in Steam and over Hollow Knight, and gone on the other tabs, in the color window and after closing the menu.
+- Confirming and canceling the color window, all switches, **Reset to defaults**, **Reload bars** and a look of my own after the plugin was reloaded and after Decky restarted.
+- With Steam made to refuse to show the volume bar over a game: the volume went back to Steam at once, and the plugin took it over again after about a second. Steam's own bar was not looked at on the screen.
 - A damaged settings file: the bars have the default look, and the damaged file is kept.
 - The check for updates. There was no release yet to download.
 
 Steam's signal for the held Steam button also came from a virtual DualSense Edge, but Steam has no brightness shortcut for it.
 
-Not checked: other handhelds, including all with an ARM processor, headphones, HDMI and Bluetooth outputs connected while the plugin runs, the PIN screen, going to sleep with a bar on the screen, adaptive brightness in changing light, the preview over a running game, choosing a color with the D-pad or a touch, and the update from a real release.
+Not checked: other handhelds, including all with an ARM processor, headphones, HDMI and Bluetooth outputs connected while the plugin runs, the PIN screen, going to sleep with a bar on the screen, adaptive brightness in changing light, choosing a color with the D-pad or a touch, and the update from a real release.
 
 ## How it works
 
