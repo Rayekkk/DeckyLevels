@@ -201,6 +201,7 @@ fn plugin(backend: Backend, ready: Ready) -> Plugin {
 }
 
 fn main() {
+    dk::plugin::relay_if_asked(); // first: under Decky Loader main runs twice
     let version = dk::plugin_version(
         &dk::plugin::plugin_dir().unwrap_or_default(),
         env!("CARGO_PKG_VERSION"),
