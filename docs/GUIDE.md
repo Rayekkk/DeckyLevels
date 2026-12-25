@@ -68,7 +68,7 @@ The last row of the panel: the version, the license, Rayek's store and [updates]
 | A name under the volume bar you do not want | Turn off **Show output name** |
 | A bar stopped showing up | Choose **Reload bars**. If that does not help, restart Decky |
 | "The change could not be saved: …" | The text says why, for example a full disk. The setting goes back to the saved one |
-| The look is back to the defaults | The settings file was damaged. A copy is next to it in `~/homebrew/settings/DeckyLevels/`, with `corrupt` in its name |
+| The look is back to the defaults | The settings file and its last good copy were damaged. The damaged settings are kept in `~/homebrew/settings/DeckyLevels/`, with `corrupt` in its name |
 | "The plugin's backend is not answering. Restart Decky." or "Settings unavailable" | Restart Decky. The bars work meanwhile. If the settings cannot be read, **Updates** is in the panel. If the check fails there too, install the newest ZIP through Decky, as in [Installation](../README.md#from-a-zip-file) |
 
 **Reporting a problem:** [open an issue](https://github.com/Rayekkk/DeckyLevels/issues) with your device, controller, SteamOS version, plugin version and the newest file from `~/homebrew/logs/DeckyLevels/`.
@@ -94,7 +94,7 @@ On a Legion Go 2 with SteamOS 3.9.10 and Decky 4.0.0:
 - The preview on the plugin's page, in Steam and over Hollow Knight, and gone on the other tabs, in the color window and after closing the menu.
 - Confirming and canceling the color window, all switches, **Reset to defaults**, **Reload bars** and a look of my own after the plugin was reloaded and after Decky restarted.
 - With Steam made to refuse to show the volume bar over a game: the volume went back to Steam at once, and the plugin took it over again after about a second. Steam's own bar was not looked at on the screen.
-- A damaged settings file: the bars have the default look, and the damaged file is kept.
+- A damaged settings file with a damaged last good copy: the bars have the default look, and the damaged settings are kept.
 - The check for updates. There was no release yet to download.
 
 Steam's signal for the held Steam button also came from a virtual DualSense Edge, but Steam has no brightness shortcut for it.
@@ -111,7 +111,7 @@ The bars are plain elements in the main window of Steam's interface. To get one 
 
 None of this is an official interface, so a Steam update may take a part away. Then that bar is off, Steam's volume bar stays, and the panel says so.
 
-The backend is a program in Rust that runs as your user, not as root. It keeps the settings and downloads the updates. Nothing runs at intervals but the daily check for updates: the bars wait for Steam's events.
+The backend is a program in Rust that runs as your user, not as root. It keeps the settings and downloads the updates. The bars do not poll, they wait for Steam's events. Two things run at intervals: a check every 2 seconds that Decky is still running, and a look every 15 minutes whether the daily check for updates is due.
 
 ## Development
 

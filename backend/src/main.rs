@@ -66,7 +66,8 @@ impl Backend {
         }
     }
 
-    /// A damaged file is kept aside by dk::fs and the defaults used; so is the default of a single value that is wrong.
+    /// A damaged file is kept aside by dk::fs and its last good copy used, or the defaults without one. A single value
+    /// that is wrong gets its own default.
     fn load(&self) {
         let defaults = defaults();
         let known = defaults.as_object().expect("an object");
