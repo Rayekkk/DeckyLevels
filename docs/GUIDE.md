@@ -99,7 +99,7 @@ On a Legion Go 2 with SteamOS 3.9.10 and Decky 4.0.0:
 
 Steam's signal for the held Steam button also came from a virtual DualSense Edge, but Steam has no brightness shortcut for it.
 
-Not checked: other handhelds, including all with an ARM processor, HDMI and Bluetooth outputs connected while the plugin runs, going to sleep with a bar on the screen, and the update from a real release.
+Not checked: HDMI and Bluetooth outputs connected while the plugin runs, going to sleep with a bar on the screen, and the update from a real release.
 
 ## How it works
 
