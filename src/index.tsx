@@ -15,8 +15,6 @@ import { Color, css, Look } from "./bar";
 import { Bars } from "./bars";
 import { attempt } from "./steam";
 
-declare const __PLUGIN_VERSION__: string;  // plugin.json's version, put in place by rollup.config.js
-
 const NAME = "Decky Levels";
 const SILENT = "The plugin's backend is not answering. Restart Decky.";
 const MAX_CORNERS = 16, CORNERS_STEP = 4;

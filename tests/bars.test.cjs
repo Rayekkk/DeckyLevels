@@ -39,11 +39,11 @@ function fakeWindow() {
   return { document, children };
 }
 
-const device = (name, volume, onboard = false) => ({ name, volume, m_VolumeChangedSubscribable: subscribable(),
+const device = (name, volume, onboard = false) => ({ volume, m_VolumeChangedSubscribable: subscribable(),
   getDeviceVolume(channel) { return channel === 1 ? this.volume : 0.77; }, BOnboardAudio: () => onboard, GetName: () => name });
 
 function fakeSteam() {
-  const steam = { requests: 0, locked: false, brightness: 0.5, level: null };
+  const steam = { requests: 0, locked: false, brightness: 0.5 };
   const devices = new Map([[1, device('Speakers', 0.4, true)]]);
   const observers = [];
   const pressed = subscribable();
