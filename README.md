@@ -93,4 +93,6 @@ Most of this code was written by AI. What I tested, and what I haven't, is liste
 
 ## About this project
 
+Decky Levels was inspired by [decky-brightness-bar](https://github.com/rasitayaz/decky-brightness-bar) and by the "Delly Volume" theme for CSS Loader. Both are good as they are, and this plugin is not meant to fix or improve them. I liked the two and wanted to bring them together in one consistent plugin.
+
 Released under [GPL-3.0-or-later](LICENSE) with [additional terms](ADDITIONAL-TERMS.md). The logo and banner are not covered by it, see [NOTICE](NOTICE). Thanks to the [people and projects](docs/GUIDE.md#credits) it builds on. Not affiliated with Valve.

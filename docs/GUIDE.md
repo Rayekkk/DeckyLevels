@@ -134,6 +134,8 @@ The code shared with my other Decky plugins comes from [DeckyKit-RS](https://git
 
 ## Credits
 
+- [decky-brightness-bar](https://github.com/rasitayaz/decky-brightness-bar) - the inspiration for the brightness bar
+- "Delly Volume", a theme for CSS Loader - the inspiration for the volume bar
 - [Decky Loader](https://decky.xyz) and [@decky/ui](https://github.com/SteamDeckHomebrew/decky-frontend-lib) - the plugin loader and the interface library
 
 Component licenses are listed in [NOTICE](../NOTICE).
