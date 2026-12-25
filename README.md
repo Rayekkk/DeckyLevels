@@ -50,13 +50,26 @@ Not checked yet: HDMI and Bluetooth outputs connected while the plugin runs, a b
 
 ## Installation
 
+Turn off or remove any other plugin that shows a brightness or volume bar, or you may see two.
+
+### From Rayek's store (recommended)
+
+1. In Gaming Mode, open **Quick Access Menu → Decky → Settings → General**.
+2. Set **Store channel** to **Custom** and paste this address:
+
+   ```
+   https://decky.rayek.workers.dev
+   ```
+
+3. Open Decky's **Store** tab and install **Decky Levels**.
+
+Plugins from the official store stay installed, but get no update offers while this channel is selected. To go back, set **Store channel** to **Default**.
+
 ### From a ZIP file
 
 1. Download `DeckyLevels-<version>.zip` from [Releases](https://github.com/Rayekkk/DeckyLevels/releases/latest).
 2. In **Decky → Settings → General**, turn on **Developer mode**.
 3. Open **Developer**, choose **Install Plugin from ZIP** and select the file.
-
-Turn off or remove any other plugin that shows a brightness or volume bar, or you may see two.
 
 ### Updating and uninstalling
 
