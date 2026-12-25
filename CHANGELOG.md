@@ -2,7 +2,7 @@
 
 All notable changes to Decky Levels, newest first.
 
-## [0.1.0] - Unreleased
+## [1.0.0] - 2026-12-25
 
 ### ✨ Added
 

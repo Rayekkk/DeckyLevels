@@ -92,7 +92,7 @@ function fakeSteam() {
 }
 
 const start = (steam = fakeSteam(), responses = backend(), wait, ui = {}) => {
-  responses.updates_check ??= { ok: true, current_version: '0.1.0', no_release: true };
+  responses.updates_check ??= { ok: true, current_version: '1.0.0', no_release: true };
   // the page is on the screen until a test puts it behind another tab of the menu
   const observers = new Set(), page = { shown: true, behind(hidden) { page.shown = !hidden; observers.forEach(o => o.tell()); } };
   class IntersectionObserver {
@@ -607,14 +607,14 @@ test('a dead backend: the bars work, the panel says so, offers the update and Tr
 });
 
 test('About: opens, goes back, and downloads from the channel in use', async () => {
-  const newer = { ok: true, current_version: '0.1.0', latest_version: '1.0.0', update_available: true, download_available: true };
+  const newer = { ok: true, current_version: '1.0.0', latest_version: '1.1.0', update_available: true, download_available: true };
   const { h, panel, calls } = await open(fakeSteam(), { ...backend(), updates_check: newer, updates_download: { ok: false, error: 'The disk is full.' } });
   find(panel(), 'Field', 'About').props.onActivate();
   await settle();
   const press = text => all(panel()).find(n => n.props?.onClick && findText(n, text)).props.onClick();
-  press('Update to 1.0.0');
+  press('Update to 1.1.0');
   await settle();
-  assert.deepEqual([calls('updates_check')[0], calls('updates_download')[0]], [['stable'], ['1.0.0', 'stable']]);
+  assert.deepEqual([calls('updates_check')[0], calls('updates_download')[0]], [['stable'], ['1.1.0', 'stable']]);
   assert.ok(findText(panel(), 'The disk is full.'));
   press('Decky Levels');
   assert.ok(find(panel(), 'SliderField', 'Rounded corners'));
